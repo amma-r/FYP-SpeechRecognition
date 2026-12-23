@@ -1,0 +1,13 @@
+torch
+torchaudio
+transformers
+datasets
+peft
+accelerate
+faster-whisper
+ctranslate2
+jiwer
+soundfile
+librosa
+psutil
+wandb
