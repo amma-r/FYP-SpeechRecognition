@@ -1,0 +1,11 @@
+# Rename to .gitignore. Dataset audio must never be committed.
+data/
+*.wav
+*.pt
+*.bin
+*.safetensors
+models/
+wandb/
+.venv/
+.env
+ 
